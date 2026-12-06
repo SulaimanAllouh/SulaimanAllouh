@@ -2,13 +2,13 @@
 
 [العربية](README.ar.md)
 
-**Civil Engineer | Project Management | Research & Development**
+**Civil Engineer | Engineering Project Management (MSc) | Research & Development**
 
 Engineering, Management and Technology for Human Well-being.
 
 I’m a civil engineer whose work began with municipal water and wastewater networks in Gaza. I have managed technology services and developed healthcare information systems. In my research, I build tools that let readers trace a reported result back to its source and check the calculation themselves.
 
-I’m an MSc candidate in Civil Engineering – Project Management at the Islamic University of Gaza. I have submitted my thesis and am awaiting defense. My research interests are **project management, disaster management, sustainability and technology**. My thesis examines how households in Gaza can prioritize feasible improvements to shelter and essential services under prolonged disruption.
+I hold an MSc in Civil Engineering (Engineering Project Management) from the Islamic University of Gaza. I defended my thesis and was awarded the degree on November 30, 2026. My research interests are **project management, disaster management, sustainability and technology**. My thesis examines how households in Gaza can prioritize feasible improvements to shelter and essential services under prolonged disruption.
 
 ## Research software and materials
 
